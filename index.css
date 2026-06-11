@@ -54,3 +54,22 @@ body{
     color:gainsboro ;
     margin: 0;
 }
+#dashboard{
+    margin-left: 270px;
+    padding: 10px;
+}
+.dash-head{
+    font-weight: bolder;
+    font-size: 25px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+.mainhead{
+    display: flex;
+    gap: 850px;
+}
+#datetime{
+    font-size: 15px;
+    padding-top: 20px;
+    color: rgb(112, 110, 110);
+    align-items: center;
+}
