@@ -166,3 +166,10 @@ body{
     align-items: center;
     gap: 5px;
 }
+.records{
+    margin-top: 60px;
+}
+.head-records{
+    font-size: 20px;
+    font-weight: bolder;
+}

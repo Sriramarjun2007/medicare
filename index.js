@@ -31,3 +31,15 @@ sidebarItems.forEach((item) => {
 });
 sidebarItems[0].style.backgroundColor = "#0ea5e9";
 sidebarItems[0].querySelector("a").style.color = "white";
+document.addEventListener("DOMContentLoaded", () => {
+    let addpatient = document.getElementById("add-patient");
+    let dashbtn = document.getElementById("dashboard-btn");
+    let dashboard = document.getElementById("dashboard");
+
+    addpatient.addEventListener("click", () => {
+        dashboard.style.display = "none";
+    });
+    dashbtn.addEventListener("click",()=>{
+        dashboard.style.display="block";
+    })
+});
