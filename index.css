@@ -13,6 +13,8 @@ body{
     font-weight: bolder;
     font-size: 25px;
     padding-left:30px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    border-bottom: 1px solid rgb(164, 162, 162);
 }
 .medi{
     color: white;
@@ -20,10 +22,35 @@ body{
 .track{
     color: #0ea5e9;
 }
+.shortcut ol{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+    margin-left: 20px;
+    margin-right: 20px;
+}
 .shortcut li{
     list-style: none;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 5px;
+    cursor: pointer;
 }
+.shortcut li:hover{
+    background-color: #1f3057;
+}
+
 .shortcut a{
     text-decoration: none;
     color: gainsboro;
+    display: block;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+.material-symbols-outlined{
+    color:gainsboro ;
+    margin: 0;
 }

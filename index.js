@@ -1,19 +1,31 @@
-function updateDateTime() {
-    const now = new Date();
+// function updateDateTime() {
+//     const now = new Date();
 
-    const options = {
-        weekday: "long",
-        year: "numeric",
-        month: "long",
-        day: "numeric"
-    };
+//     const options = {
+//         weekday: "long",
+//         year: "numeric",
+//         month: "long",
+//         day: "numeric"
+//     };
 
-    const date = now.toLocaleDateString("en-IN", options);
-    const time = now.toLocaleTimeString("en-IN");
+//     const date = now.toLocaleDateString("en-IN", options);
+//     const time = now.toLocaleTimeString("en-IN");
 
-    document.getElementById("datetime").innerHTML =
-        `${date} | ${time}`;
-}
+//     document.getElementById("datetime").innerHTML =
+//         `${date} | ${time}`;
+// }
 
-updateDateTime();
-setInterval(updateDateTime, 1000);
+// updateDateTime();
+// setInterval(updateDateTime, 1000);
+const sidebarItems = document.querySelectorAll(".keys");
+sidebarItems.forEach((item) => {
+    item.addEventListener("click", () => {
+        sidebarItems.forEach((i) => {
+            i.style.backgroundColor = "";
+            i.querySelector("a").style.color = "";
+        });
+
+        item.style.backgroundColor = "#0ea5e9";
+        item.querySelector("a").style.color = "white";
+    });
+});
