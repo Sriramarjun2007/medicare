@@ -1,0 +1,29 @@
+body{
+    margin: 0;
+}
+.side-bar{
+    margin: 0;
+    background-color: #0f172a;
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+}
+.web-name{
+    display: flex;
+    font-weight: bolder;
+    font-size: 25px;
+    padding-left:30px;
+}
+.medi{
+    color: white;
+}
+.track{
+    color: #0ea5e9;
+}
+.shortcut li{
+    list-style: none;
+}
+.shortcut a{
+    text-decoration: none;
+    color: gainsboro;
+}
