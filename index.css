@@ -56,20 +56,113 @@ body{
 }
 #dashboard{
     margin-left: 270px;
-    padding: 10px;
+    padding: 20px;
 }
+
+.mainhead{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
 .dash-head{
     font-weight: bolder;
     font-size: 25px;
     font-family: "Plus Jakarta Sans", sans-serif;
 }
-.mainhead{
-    display: flex;
-    gap: 850px;
-}
+
 #datetime{
     font-size: 15px;
-    padding-top: 20px;
     color: rgb(112, 110, 110);
+}
+
+.content-of-dash{
+    margin-top: 20px;
+}
+
+.dashboard-cards{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 350px;
+    height: 100px;
+    background-color: white;
+    border: 1px solid #dbe2ea;
+    border-radius: 25px;
+    display: flex;
     align-items: center;
+    padding: 0 30px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.icon{
+    font-size: 45px ;
+    padding: 18px;
+    border-radius: 15px;
+}
+
+.blue{
+    color: #1d9bf0;
+    background-color: #edf5fb;
+}
+
+.green{
+    color: #10b981;
+    background-color: #eafaf3;
+}
+
+.details{
+    margin-left: 20px;
+}
+
+.details p{
+    margin: 0;
+    font-size: 15px;
+    color: #64748b;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.details h1{
+    margin: 5px 0 0;
+    font-size: 30px;
+    color: #0f172a;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.actions{
+    justify-content: center;
+    gap: 15px;
+}
+
+.actions button{
+    width: 180px;
+    height: 60px;
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+    font-size: 15px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    
+}
+
+.add-btn{
+    background-color: #1d9bf0;
+    color: white;
+      display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.search-btn{
+    background-color: #edf5fb;
+    color: #1d9bf0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
 }
